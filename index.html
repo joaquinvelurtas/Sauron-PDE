@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sauron | Punta del Este</title>
+<meta name="description" content="Marcas, influencers y tendencias de la temporada en Punta del Este. Corona, Stella Artois y Michelob Ultra.">
+<meta property="og:title" content="Sauron | Punta del Este">
+<meta property="og:description" content="Noticias, conversación en X y tendencias de Punta del Este.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joaquinvelurtas.github.io/Sauron-PDE/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sauron | Punta del Este">
+<link rel="icon" href="barddur.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080e1c;--card:#111c30;--line:#23344b;--fg:#f3f6ff;--soft:#adbbcf;--sea:#66e5d2;--sand:#ffd08c;--space:clamp(17px,3vw,62px)}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{font:16px/1.45 "DM Sans",Arial,sans-serif;color:var(--fg);background:var(--bg);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{border:none;background:none;padding:0}button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
+header,footer,.identity,.pager,nav,.top,.filters,.tags,.source,.tools{display:flex;align-items:center;gap:12px}header,footer,.top{justify-content:space-between}
+header{padding:20px var(--space);border-bottom:1px solid var(--line)}.identity img{width:48px;height:48px;object-fit:contain}h1,h2,h3,.empty strong{font-family:Outfit,"DM Sans",sans-serif;line-height:1.16;letter-spacing:-.025em}
+h1{font-size:clamp(21px,2vw,32px)}.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.19em;color:var(--sea);font-size:11px;margin-bottom:3px}
+nav{gap:clamp(14px,2.5vw,46px)}nav button{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:15px;font-weight:600;padding:10px 0;position:relative}
+nav button[aria-pressed=true]{color:white}nav button[aria-pressed=true]:after{content:"";position:absolute;inset:auto 0 -4px;height:3px;border-radius:8px;background:var(--sea)}nav button:hover{color:white}
+main{display:flex;flex-direction:column;flex:1;padding:clamp(21px,3vh,40px) var(--space);gap:18px}h2{font-size:clamp(25px,2.5vw,40px);font-weight:600}h3{font-size:clamp(19px,1.6vw,28px)}
+.top,.filters,.tags{flex-wrap:wrap}.filters{gap:7px}.filters button,.pager button,.tools button{padding:8px 15px;border:1px solid #35445a;border-radius:99px;color:var(--soft);font-size:14px;font-weight:600}
+.filters button[aria-pressed=true],.filters button:hover,.pager button:hover,.tools button:hover{background:var(--sea);color:var(--bg);border-color:var(--sea)}
+#summary{max-width:1100px;font-size:clamp(15px,1.1vw,20px);color:#c7d3e6}
+#board{flex:1;display:grid;gap:16px;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr));grid-auto-rows:1fr}
+.card,.group{border:1px solid var(--line);background:var(--card);border-radius:17px;display:flex;flex-direction:column;gap:16px;padding:clamp(16px,1.5vw,31px);min-width:0;overflow-wrap:anywhere}
+.card:hover{border-color:var(--sea);background:#15243a}.card p,.signal p{color:var(--soft);font-size:clamp(15px,1.05vw,20px);line-height:1.53}
+.tags{gap:7px}.tag{font-size:12px;font-weight:700;color:var(--sea);background:#19343e;padding:5px 10px;border-radius:7px}.brand{background:#392f26;color:var(--sand)}.creator{background:#292846;color:#d6cbff}
+.meta,.metrics,.source,#updated,#count{font-size:14px;color:var(--soft)}.metrics{display:flex;flex-wrap:wrap;gap:12px}.source{margin-top:auto;border-top:1px solid #2a3b52;padding-top:14px}.source img{width:31px;height:31px;object-fit:contain;background:white;border-radius:6px;padding:2px}.source b{color:var(--fg);font-size:15px}.out{margin-left:auto;font-size:21px;color:var(--sea)}
+.group h3{color:var(--sea)}.signal{border-top:1px solid #2a3b52;padding-top:15px}.signal strong{font-size:17px}.signal p{margin:7px 0}.signal a{font-size:14px;color:var(--sea);padding-right:14px;text-decoration:underline;text-underline-offset:3px}
+.empty{align-self:stretch;text-align:center;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:14px;min-height:300px;background:radial-gradient(ellipse at 50% 50%,#11263955,transparent 60%)}.empty svg{width:124px}.empty strong{font-size:26px}.empty p{color:var(--soft);max-width:440px;text-wrap:balance}
+footer{border-top:1px solid var(--line);padding:10px var(--space);min-height:70px;gap:18px}footer img{width:96px;height:49px;object-fit:cover}footer .tools{gap:8px}.tools button{padding:7px 13px;min-height:36px}#count{font-variant-numeric:tabular-nums;min-width:42px;text-align:center}.pager{justify-content:center}#stale{color:var(--sand)}[hidden]{display:none!important}
+@media(max-width:820px){header{flex-direction:column;align-items:flex-start}nav{width:100%;justify-content:space-between;gap:8px}nav button{font-size:14px}#board{grid-auto-rows:auto}footer{flex-wrap:wrap;gap:12px}#updated{font-size:12px}footer img{width:74px}main{gap:17px}.filters button{padding:7px 11px;font-size:13px}.top{gap:16px}.empty{min-height:32vh}}
+@media(max-width:540px){#updated{order:3;width:100%;padding-bottom:6px}.identity img{width:39px;height:39px}.tools button{min-width:38px}header{padding-top:16px}nav button{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="identity"><img src="barddur.png" alt=""><div><div class="kicker">Sauron</div><h1>Punta del Este</h1></div></div>
+  <nav aria-label="Vistas del análisis"><button>Portales</button><button>Conversación en X</button><button>Tendencias</button></nav>
+</header>
+<main>
+  <div class="top"><h2 id="heading"></h2><div class="filters" id="filters" aria-label="Filtrar publicaciones"></div></div>
+  <p id="summary" hidden></p>
+  <p id="stale" role="status" hidden></p>
+  <div id="board" aria-live="polite"></div>
+  <div class="pager" id="pager" hidden><button id="less">Anterior</button><span id="count"></span><button id="more">Siguiente</button></div>
+</main>
+<footer>
+  <div id="updated">Esperando la primera actualización</div>
+  <div class="tools"><button id="prev" aria-label="Vista anterior">←</button><button id="pause">Pausar</button><button id="next" aria-label="Vista siguiente">→</button></div>
+  <img src="draftline_logo.png" alt="draftLine">
+</footer>
+<template id="empty">
+  <section class="empty">
+    <svg viewBox="0 0 148 92" fill="none" aria-hidden="true">
+      <path d="M36 52a38 38 0 0176 0" fill="#efb578"/>
+      <path d="M15 52h118M33 61h44m9 0h27M50 70h16m9 0h23M62 79h24" stroke="#66e5d2" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M112 15q6-1 9 4 3-6 9-6M8 34q8-1 11 4 3-7 10-7" stroke="#b8cce6" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <strong></strong><p></p>
+  </section>
+</template>
+<script src="dashboard.js"></script>
+</body>
+</html>
