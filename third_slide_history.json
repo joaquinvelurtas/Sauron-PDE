@@ -1,1 +1,119 @@
-{"schema_version":1,"methodology_version":"sauron_pde_v1","topics":{},"pillars":{}}
+{
+  "schema_version": 1,
+  "methodology_version": "sauron_pde_v1",
+  "topics": {
+    "arranque_temporada_pde_2027": {
+      "label": "Arranque de temporada en Punta del Este",
+      "aliases": [
+        "inicio de temporada PDE",
+        "temporada 2027",
+        "aeropuerto y puerto a pleno",
+        "apertura La Huella"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": 5,
+          "x_engagement": 2,
+          "x_views": 180,
+          "news_articles": 1
+        }
+      ]
+    },
+    "famosos_vidriera_pde": {
+      "label": "Famosos argentinos en PDE como vidriera",
+      "aliases": [
+        "celebridades en José Ignacio",
+        "famosos en la playa",
+        "Navidad de famosos en PDE"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": 3,
+          "x_engagement": 0,
+          "x_views": 223,
+          "news_articles": 4
+        }
+      ]
+    },
+    "precios_premium_fiestas_pde": {
+      "label": "Precios premium en fiestas de PDE",
+      "aliases": [
+        "cerveza USD 25",
+        "carta de tragos viral",
+        "cuánto cuesta salir en PDE"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        }
+      ]
+    },
+    "electronica_fin_de_ano_pde": {
+      "label": "Fiestas electrónicas de fin de año en PDE",
+      "aliases": [
+        "Michael Bibi Año Nuevo",
+        "fiesta electrónica José Ignacio"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        }
+      ]
+    },
+    "stella_artois_influencers_pde": {
+      "label": "Stella Artois con influencers en PDE",
+      "aliases": [
+        "Giani Odoguardi Stella Artois",
+        "creadores con Stella en PDE"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": 1,
+          "x_engagement": 32,
+          "x_views": 518,
+          "news_articles": 0
+        }
+      ]
+    },
+    "corona_sunset_pde": {
+      "label": "Corona Sunset en Punta del Este",
+      "aliases": [
+        "Corona Sunset verano",
+        "atardecer Corona PDE"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-23",
+          "to_date": "2026-12-29",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
+    }
+  },
+  "pillars": {}
+}
