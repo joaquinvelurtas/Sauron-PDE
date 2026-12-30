@@ -91,12 +91,8 @@ function renderCards(raw){
     return;
   }
   const maxCols=innerWidth>1399?4:innerWidth>1019?3:innerWidth>639?2:1;
-  const maxRows=innerWidth<820?4:innerHeight>840 && !view?2:1;
-  const limit=maxCols*maxRows;
-  pages=Math.ceil(hits.length/limit);
-  page=Math.min(page,pages-1);
-  let subset=hits.slice(page*limit,(page+1)*limit);
-  const cols=Math.min(maxCols,Math.ceil(subset.length/Math.ceil(subset.length/maxCols)));
+  const subset=hits;
+  const cols=Math.min(maxCols,subset.length);
   $("board").style.setProperty("--cols",cols);
   $("board").append(...subset.map(card));
 }
@@ -107,9 +103,7 @@ function renderInsights(d){
   $("summary").textContent=[d.period?.from_date && (d.period.from_date+"  →  "+d.period.to_date),r.takeaway].filter(Boolean).join("     ·     ");
   if(!groups.length) {waiting("Todavía no hay tendencias","La evolución se muestra cuando hay señales de la semana con fuentes verificables.");return;}
   const maxCols=innerWidth>1070?3:innerWidth>639?2:1;
-  pages=Math.ceil(groups.length/maxCols);
-  page=Math.min(page,pages-1);
-  const subset=groups.slice(page*maxCols,(page+1)*maxCols);
+  const subset=groups;
   $("board").style.setProperty("--cols",subset.length);
   for(const [label,arr] of subset){
     const group=node("section","group");
