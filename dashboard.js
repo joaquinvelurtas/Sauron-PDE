@@ -102,10 +102,9 @@ function renderInsights(d){
     ["En crecimiento",t.emerging],["En continuidad",t.persistent],["En descenso",t.declining]].filter(g=>list(g[1]).length);
   $("summary").textContent=[d.period?.from_date && (d.period.from_date+"  →  "+d.period.to_date),r.takeaway].filter(Boolean).join("     ·     ");
   if(!groups.length) {waiting("Todavía no hay tendencias","La evolución se muestra cuando hay señales del período con fuentes verificables.");return;}
-  const maxCols=innerWidth>1070?3:innerWidth>639?2:1;
-  const subset=groups;
-  $("board").style.setProperty("--cols",Math.min(maxCols,subset.length));
-  for(const [label,arr] of subset){
+  const maxCols=innerWidth>=1536?6:innerWidth>=1280?5:innerWidth>=960?4:innerWidth>=640?2:1;
+  $("board").style.setProperty("--cols",Math.min(maxCols,groups.length));
+  for(const [label,arr] of groups){
     const group=node("section","group");
     group.append(node("h3","",label));
     for(const item of arr){
