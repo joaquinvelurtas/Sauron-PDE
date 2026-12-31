@@ -2,39 +2,37 @@
   "schema_version": 3,
   "methodology_version": "sauron_pde_v1",
   "period": {
-    "period_id": "2026-W53",
-    "from_date": "2026-12-23",
-    "to_date": "2026-12-29",
-    "days": 7
+    "period_id": "3d-2026-12-30",
+    "from_date": "2026-12-28",
+    "to_date": "2026-12-30",
+    "days": 3
   },
   "trend_status": {
     "emerging": [
       {
         "topic_id": "arranque_temporada_pde_2027",
-        "title": "Arranque de temporada 2027: PDE se llena",
-        "summary": "En X crece la conversación sobre el inicio del verano, con aeropuerto y puerto a pleno, y La Huella abrió la temporada con una fiesta. La ventana de ocasiones sociales de verano ya está activa.",
-        "current_value": 5,
+        "title": "Temporada 2027 arranca con récord de argentinos en PDE",
+        "summary": "Casi 110.000 argentinos ingresaron a Uruguay en 10 días, liderando los arrivals de temporada. La alta demanda pese a precios premium confirma que PDE sigue siendo un destino aspiracional irrenunciable.",
+        "current_value": 2,
         "historical_value": null,
         "source_support": [
-          "x",
           "news"
         ]
       },
       {
         "topic_id": "famosos_vidriera_pde",
-        "title": "Famosos argentinos convierten PDE en vidriera",
-        "summary": "Pampita, Wanda Nara, Uma Thurman y figuras que pasaron Navidad en PDE dominan la cobertura. Las salidas y paradores de famosos marcan el código aspiracional que las marcas pueden capitalizar.",
-        "current_value": 3,
+        "title": "Famosos argentinos inundan PDE como vitrina de temporada",
+        "summary": "Wanda Nara, Valentina Barbier y Ámbar de Benedictis entre otros lideran coberturas desde PDE. El balneario opera como vitrina donde marcas y tendencias ganan alta visibilidad en temporada.",
+        "current_value": 4,
         "historical_value": null,
         "source_support": [
-          "x",
           "news"
         ]
       },
       {
-        "topic_id": "precios_premium_fiestas_pde",
-        "title": "Cerveza a USD 25: el precio de la fiesta premium",
-        "summary": "La carta viral de una fiesta electrónica en José Ignacio, con cerveza a USD 25 y agua a USD 12, instaló el debate sobre cuánto cuesta salir en PDE y tensiona el valor percibido de la cerveza.",
+        "topic_id": "electronica_fin_de_ano_pde",
+        "title": "Naomi Campbell como DJ: electrónica y lujo marcan el fin de año",
+        "summary": "Naomi Campbell DJeó en La Barra para una fiesta de Cipriani. La electrónica premium se consolida como eje del fin de año en PDE, uniendo nocturnidad y lujo en una ocasión de alto impacto.",
         "current_value": 1,
         "historical_value": null,
         "source_support": [
@@ -46,69 +44,47 @@
     "declining": []
   },
   "market_radar": {
-    "brand": [
-      {
-        "entity": "Stella Artois",
-        "headline": "Presente en el verano de creadores jóvenes",
-        "summary": "Las stories de Guido Barbosch con Giani Odoguardi, Tobi Juárez y Benicio Gravier en PDE junto a Stella Artois circularon en X. La marca entra en la temporada a través de influencers argentinos.",
-        "source_urls": [
-          "https://x.com/giamilaupdates/status/2137960486469857412"
-        ],
-        "asset_key": null
-      },
-      {
-        "entity": "Corona",
-        "headline": "Corona Sunset abre el verano en PDE",
-        "summary": "En X se menciona el evento Corona Sunset como inicio del verano en Punta del Este, con música y experiencias. El atardecer y la música en vivo son el territorio de temporada que la marca activa.",
-        "source_urls": [
-          "https://x.com/Quatromanos_uy/status/2137957260731314362"
-        ],
-        "asset_key": null
-      }
-    ],
+    "brand": [],
     "category": [
       {
-        "entity": "Fiestas electrónicas",
-        "headline": "La electrónica manda en el fin de año",
-        "summary": "Michael Bibi recibe el 2027 entre viñedos y una fiesta electrónica en José Ignacio se viralizó por sus precios. La noche electrónica es la ocasión premium del fin de año, con la cerveza en la carta.",
+        "entity": "Temporada alta en PDE",
+        "headline": "110K argentinos en 10 días: peak de consumo en temporada",
+        "summary": "Casi 110K argentinos ingresaron en 10 días, marcando el pico de temporada. Ventana de mayor concentración de ocasiones de consumo en el destino para marcas que buscan capturar el momento.",
         "source_urls": [
-          "https://tn.com.ar/show/novedades/2026/12/29/michel-bibi-recibira-el-2027-en-punta-del-este-con-varios-famosos-entre-el-publico",
-          "https://www.infobae.com/economia/2026/12/28/fue-a-una-fiesta-electronica-en-punta-del-este-y-mostro-la-carta-de-tragos-los-precios-se-viralizaron"
+          "https://www.lanacion.com.ar/sociedad/muy-buen-comienzo-de-verano-casi-110000-argentinos-ya-ingresaron-a-uruguay-y-lideraron-los-arribos-nid30122026"
         ],
         "asset_key": null
       },
       {
-        "entity": "Paradores de José Ignacio",
-        "headline": "El parador como escenario social del verano",
-        "summary": "La Huella inauguró la temporada con empresarios, chefs y famosos, y Uma Thurman fue vista en un parador. Los paradores concentran el encuentro social y la exposición aspiracional de la temporada.",
+        "entity": "Playas de PDE",
+        "headline": "Cada playa tiene su tribu: oportunidad de targeting",
+        "summary": "La Mansa, La Brava, Montoya y Garzón atraen perfiles distintos. Oportunidad para marcas que busquen activar territorialmente con mensajes diferenciados según el perfil y tribu de cada playa.",
         "source_urls": [
-          "https://www.infobae.com/fotos/2026/12/28/54-fotos-de-una-celebracion-top-que-inauguro-la-temporada-2027-en-punta-del-este",
-          "https://www.infobae.com/teleshow/2026/12/28/uma-thurman-a-pura-belleza-al-natural-en-punta-del-este-look-relajado-parador-y-buena-compania"
+          "https://www.infobae.com/tendencias/2026/12/30/la-mansa-la-brava-montoya-y-garzon-cuales-son-las-playas-mas-codiciadas-del-verano-en-punta-del-este"
         ],
         "asset_key": null
       }
     ],
     "influencers": [
       {
-        "entity": "Giani Odoguardi",
-        "headline": "Verano en PDE junto a Stella Artois",
-        "summary": "Aparece con Guido Barbosch, Tobi Juárez y Benicio Gravier en Punta del Este junto a Stella Artois, según stories difundidas en X. Es el único cruce explícito influencer + marca detectado.",
+        "entity": "Naomi Campbell",
+        "headline": "DJ de lujo en La Barra con Cipriani",
+        "summary": "DJ en Casablanca Beach Club para Cipriani en La Barra. Figuras de escala global que eligen PDE consolidan su imagen internacional y crean asociaciones de marca naturales para el lujo y lo aspiracional.",
         "source_urls": [
-          "https://x.com/giamilaupdates/status/2137960486469857412"
+          "https://www.lanacion.com.ar/espectaculos/personajes/naomi-campbell-protagonizo-una-exclusiva-fiesta-en-la-noche-de-punta-del-este-nid30122026"
         ],
         "asset_key": null
       },
       {
-        "entity": "Pampita",
-        "headline": "Noches con amigas y entrenamiento en la playa",
-        "summary": "Su primera salida tras la separación, una noche de moda con amigas en José Ignacio, y su rutina de TRX en la playa la ubican en el centro de la cobertura del verano en PDE.",
+        "entity": "Wanda Nara",
+        "headline": "Contenido aspiracional en barco desde PDE",
+        "summary": "Publicó fotos en bikini desde un barco con el hashtag 'donde quiero estar'. Su contenido asocia a PDE con libertad y lujo accesible, señal de oportunidad para marcas de lifestyle con alta visibilidad.",
         "source_urls": [
-          "https://www.infobae.com/teleshow/2026/12/29/la-primera-salida-de-pampita-luego-de-su-separacion-noche-de-moda-y-amigas-en-jose-ignacio",
-          "https://www.infobae.com/teleshow/2026/12/28/pampita-soltera-y-en-bikini-el-video-de-su-duro-entrenamiento-al-aire-libre-en-punta-del-este"
+          "https://tn.com.ar/show/famosos/2026/12/30/wanda-nara-lucio-sus-bikinis-en-una-produccion-de-fotos-hot-a-bordo-de-un-barco-en-punta-del-este-donde-quiero-estar"
         ],
         "asset_key": null
       }
     ],
-    "takeaway": "PDE arranca la temporada con fiestas, paradores y famosos como vidriera. Stella y Corona ya están presentes; el desafío es sostener valor frente a precios premium virales."
+    "takeaway": "El arranque combina récord de turistas, figuras globales y fiestas electrónicas: ventana de alta exposición para marcas que sepan territorializar sus ocasiones."
   }
 }

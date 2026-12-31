@@ -19,6 +19,15 @@
           "x_engagement": 2,
           "x_views": 180,
           "news_articles": 1
+        },
+        {
+          "period_id": "3d-2026-12-30",
+          "from_date": "2026-12-28",
+          "to_date": "2026-12-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -37,6 +46,15 @@
           "x_volume": 3,
           "x_engagement": 0,
           "x_views": 223,
+          "news_articles": 4
+        },
+        {
+          "period_id": "3d-2026-12-30",
+          "from_date": "2026-12-28",
+          "to_date": "2026-12-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
           "news_articles": 4
         }
       ]
@@ -71,6 +89,15 @@
           "period_id": "2026-W53",
           "from_date": "2026-12-23",
           "to_date": "2026-12-29",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "3d-2026-12-30",
+          "from_date": "2026-12-28",
+          "to_date": "2026-12-30",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
