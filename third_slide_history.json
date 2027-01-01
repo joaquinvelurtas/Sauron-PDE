@@ -8,7 +8,8 @@
         "inicio de temporada PDE",
         "temporada 2027",
         "aeropuerto y puerto a pleno",
-        "apertura La Huella"
+        "apertura La Huella",
+        "110 mil argentinos en Uruguay"
       ],
       "series": [
         {
@@ -28,6 +29,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -36,7 +46,8 @@
       "aliases": [
         "celebridades en José Ignacio",
         "famosos en la playa",
-        "Navidad de famosos en PDE"
+        "Navidad de famosos en PDE",
+        "Reina Máxima en PDE"
       ],
       "series": [
         {
@@ -52,6 +63,15 @@
           "period_id": "3d-2026-12-30",
           "from_date": "2026-12-28",
           "to_date": "2026-12-30",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 4
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -75,6 +95,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -82,7 +111,9 @@
       "label": "Fiestas electrónicas de fin de año en PDE",
       "aliases": [
         "Michael Bibi Año Nuevo",
-        "fiesta electrónica José Ignacio"
+        "fiesta electrónica José Ignacio",
+        "Calu Rivero DJ Manantiales",
+        "agenda electrónica verano 2027"
       ],
       "series": [
         {
@@ -102,6 +133,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -109,7 +149,8 @@
       "label": "Stella Artois con influencers en PDE",
       "aliases": [
         "Giani Odoguardi Stella Artois",
-        "creadores con Stella en PDE"
+        "creadores con Stella en PDE",
+        "stellitos en PDE"
       ],
       "series": [
         {
@@ -119,6 +160,15 @@
           "x_volume": 1,
           "x_engagement": 32,
           "x_views": 518,
+          "news_articles": 0
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
+          "x_volume": 1,
+          "x_engagement": 56,
+          "x_views": 1203,
           "news_articles": 0
         }
       ]
@@ -134,6 +184,15 @@
           "period_id": "2026-W53",
           "from_date": "2026-12-23",
           "to_date": "2026-12-29",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        },
+        {
+          "period_id": "3d-2026-12-31",
+          "from_date": "2026-12-29",
+          "to_date": "2026-12-31",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,

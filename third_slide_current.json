@@ -2,27 +2,17 @@
   "schema_version": 3,
   "methodology_version": "sauron_pde_v1",
   "period": {
-    "period_id": "3d-2026-12-30",
-    "from_date": "2026-12-28",
-    "to_date": "2026-12-30",
+    "period_id": "3d-2026-12-31",
+    "from_date": "2026-12-29",
+    "to_date": "2026-12-31",
     "days": 3
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "arranque_temporada_pde_2027",
-        "title": "Temporada 2027 arranca con récord de argentinos en PDE",
-        "summary": "Casi 110.000 argentinos ingresaron a Uruguay en 10 días, liderando los arrivals de temporada. La alta demanda pese a precios premium confirma que PDE sigue siendo un destino aspiracional irrenunciable.",
-        "current_value": 2,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
         "topic_id": "famosos_vidriera_pde",
-        "title": "Famosos argentinos inundan PDE como vitrina de temporada",
-        "summary": "Wanda Nara, Valentina Barbier y Ámbar de Benedictis entre otros lideran coberturas desde PDE. El balneario opera como vitrina donde marcas y tendencias ganan alta visibilidad en temporada.",
+        "title": "Los famosos convierten PDE en la gran vidriera del verano",
+        "summary": "Reina Máxima, Wanda Nara y Calu Rivero coparon paradores y escenarios de PDE: el destino funciona como set aspiracional que amplifica las ocasiones de consumo premium a través de medios y redes.",
         "current_value": 4,
         "historical_value": null,
         "source_support": [
@@ -31,12 +21,22 @@
       },
       {
         "topic_id": "electronica_fin_de_ano_pde",
-        "title": "Naomi Campbell como DJ: electrónica y lujo marcan el fin de año",
-        "summary": "Naomi Campbell DJeó en La Barra para una fiesta de Cipriani. La electrónica premium se consolida como eje del fin de año en PDE, uniendo nocturnidad y lujo en una ocasión de alto impacto.",
-        "current_value": 1,
+        "title": "La electrónica domina la agenda de fin de año en PDE",
+        "summary": "La agenda electrónica del verano 2027 llega hasta el 20 de febrero y Calu Rivero debutó como DJ en Manantiales. La música se consolida como eje de las fiestas en PDE, atrayendo al público joven premium.",
+        "current_value": 2,
         "historical_value": null,
         "source_support": [
           "news"
+        ]
+      },
+      {
+        "topic_id": "stella_artois_influencers_pde",
+        "title": "Stella Artois activa la red 'stellitos' en PDE",
+        "summary": "Giani Odoguardi compartió su escapada a PDE con Stella Artois y 'los stellitos' en X (53 likes, 1.203 views): la marca se integra al circuito de creadores jóvenes que eligen PDE como destino de temporada.",
+        "current_value": 1,
+        "historical_value": null,
+        "source_support": [
+          "x"
         ]
       }
     ],
@@ -44,47 +44,59 @@
     "declining": []
   },
   "market_radar": {
-    "brand": [],
+    "brand": [
+      {
+        "entity": "Stella Artois",
+        "headline": "Los 'stellitos' llevan Stella al verano joven de PDE",
+        "summary": "Giani Odoguardi protagonizó el único posteo verificado de Stella Artois en PDE. La marca se posiciona entre creadores jóvenes con potencial para activar el circuito social premium del verano.",
+        "source_urls": [
+          "https://x.com/i/status/2138792850363953305"
+        ],
+        "asset_key": null
+      }
+    ],
     "category": [
       {
-        "entity": "Temporada alta en PDE",
-        "headline": "110K argentinos en 10 días: peak de consumo en temporada",
-        "summary": "Casi 110K argentinos ingresaron en 10 días, marcando el pico de temporada. Ventana de mayor concentración de ocasiones de consumo en el destino para marcas que buscan capturar el momento.",
+        "entity": "Fiestas electrónicas",
+        "headline": "La electrónica es el territorio central del verano 2027",
+        "summary": "La agenda electrónica llega hasta el 20 de febrero en PDE. Las fiestas en paradores y viñedos concentran las ocasiones premium del verano: tensión entre precio de acceso y deseo de participar.",
         "source_urls": [
-          "https://www.lanacion.com.ar/sociedad/muy-buen-comienzo-de-verano-casi-110000-argentinos-ya-ingresaron-a-uruguay-y-lideraron-los-arribos-nid30122026"
+          "https://www.infobae.com/inhouse/2026/12/31/musica-playas-y-grandes-fiestas-asi-sera-la-agenda-electronica-del-verano-2027/",
+          "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion/"
         ],
         "asset_key": null
       },
       {
-        "entity": "Playas de PDE",
-        "headline": "Cada playa tiene su tribu: oportunidad de targeting",
-        "summary": "La Mansa, La Brava, Montoya y Garzón atraen perfiles distintos. Oportunidad para marcas que busquen activar territorialmente con mensajes diferenciados según el perfil y tribu de cada playa.",
+        "entity": "Turismo argentino en PDE",
+        "headline": "Más de 110 mil argentinos ya ingresaron a Uruguay",
+        "summary": "Más de 110.000 argentinos ingresaron a Uruguay en el inicio del verano, con vuelos a PDE en crecimiento. El dato abre oportunidades para marcas que acompañen el ritual del viaje pese a la barrera del costo.",
         "source_urls": [
-          "https://www.infobae.com/tendencias/2026/12/30/la-mansa-la-brava-montoya-y-garzon-cuales-son-las-playas-mas-codiciadas-del-verano-en-punta-del-este"
+          "https://www.infobae.com/tendencias/2026/12/31/verano-en-uruguay-mas-de-110000-argentinos-ingresaron-al-pais-y-crecen-los-vuelos-a-punta-del-este/"
         ],
         "asset_key": null
       }
     ],
     "influencers": [
       {
-        "entity": "Naomi Campbell",
-        "headline": "DJ de lujo en La Barra con Cipriani",
-        "summary": "DJ en Casablanca Beach Club para Cipriani en La Barra. Figuras de escala global que eligen PDE consolidan su imagen internacional y crean asociaciones de marca naturales para el lujo y lo aspiracional.",
+        "entity": "Calu Rivero",
+        "headline": "Calu Rivero se instala como DJ en el circuito nocturno de PDE",
+        "summary": "Apareció en dos contextos clave: como DJ en Manantiales junto a La Bomba de Tiempo y en el evento de Baron B. Figura más transversal del período entre música electrónica, marca y circuito aspiracional.",
         "source_urls": [
-          "https://www.lanacion.com.ar/espectaculos/personajes/naomi-campbell-protagonizo-una-exclusiva-fiesta-en-la-noche-de-punta-del-este-nid30122026"
+          "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion/",
+          "https://www.infobae.com/fotos/2026/12/31/zaira-nara-diego-boneta-y-calu-rivero-brillaron-en-el-exclusivo-evento-de-baron-b-en-punta-del-este/"
         ],
         "asset_key": null
       },
       {
-        "entity": "Wanda Nara",
-        "headline": "Contenido aspiracional en barco desde PDE",
-        "summary": "Publicó fotos en bikini desde un barco con el hashtag 'donde quiero estar'. Su contenido asocia a PDE con libertad y lujo accesible, señal de oportunidad para marcas de lifestyle con alta visibilidad.",
+        "entity": "Giani Odoguardi",
+        "headline": "Giani Odoguardi activa Stella Artois en el free shop del verano",
+        "summary": "@giamilaupdates compartió a Giani Odoguardi en PDE con Stella Artois: el creador combina presencia en el destino con activación de marca, señal de integración orgánica entre lifestyle y cerveza premium.",
         "source_urls": [
-          "https://tn.com.ar/show/famosos/2026/12/30/wanda-nara-lucio-sus-bikinis-en-una-produccion-de-fotos-hot-a-bordo-de-un-barco-en-punta-del-este-donde-quiero-estar"
+          "https://x.com/i/status/2138792850363953305"
         ],
         "asset_key": null
       }
     ],
-    "takeaway": "El arranque combina récord de turistas, figuras globales y fiestas electrónicas: ventana de alta exposición para marcas que sepan territorializar sus ocasiones."
+    "takeaway": "PDE arrancó con celebrities, electrónica y turismo argentino a pleno: Stella Artois ya está en el circuito joven a través de Giani Odoguardi y 'los stellitos'."
   }
 }
