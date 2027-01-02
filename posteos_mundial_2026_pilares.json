@@ -1,7 +1,7 @@
 {
   "overview": {
     "portales": {
-      "summary": "El 31 de diciembre marcó el inicio de la temporada en PDE: Calu Rivero debutó como DJ en Manantiales, la reina Máxima almorzó en La Huella y más de 110.000 argentinos ya ingresaron a Uruguay, con la agenda electrónica activa hasta el 20 de febrero."
+      "summary": "El 2027 en Punta del Este arrancó con una gala exclusiva en La Huella, una maratón de cachengue y electrónica bajo las estrellas, y la élite argentina colmando José Ignacio y Manantiales como epicentro aspiracional del verano."
     }
   },
   "items": [
@@ -9,92 +9,104 @@
       "lugar": "Punta del Este",
       "marcas": [],
       "influencers": [],
-      "vinculo": "agenda",
-      "resumen": "La agenda electrónica del verano 2027 se extiende hasta el 20 de febrero con fechas de Miller en PDE, consolidando la música electrónica como eje de la temporada.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Música y fiestas electrónicas llenan la agenda de PDE",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/inhouse/2026/12/31/musica-playas-y-grandes-fiestas-asi-sera-la-agenda-electronica-del-verano-2027/"
-    },
-    {
-      "lugar": "Manantiales",
-      "marcas": [],
-      "influencers": [
-        "Calu Rivero"
-      ],
       "vinculo": "presencia",
-      "resumen": "Calu Rivero actuó como DJ en una fiesta en Manantiales junto a La Bomba de Tiempo. Con fecha para el 6 de enero, PDE activa talentos cruzados en el circuito electrónico.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Calu Rivero debuta como DJ junto a La Bomba de Tiempo",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion/"
-    },
-    {
-      "lugar": "Punta del Este",
-      "marcas": [],
-      "influencers": [
-        "Rossella Della Giovampaola",
-        "Patricia Della Giovampaola"
-      ],
-      "vinculo": "presencia",
-      "resumen": "Rossella y Patricia Della Giovampaola marcaron tendencia en un almuerzo en PDE. Los almuerzos en paradores se afirman como ocasión social clave del verano influencer argentino.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Las Della Giovampaola marcan tendencia en almuerzo en PDE",
-      "medio": "TN",
-      "url": "https://tn.com.ar/estilo/celebridades/2026/12/31/rossella-y-patricia-della-giovampaola-marcaron-tendencia-en-un-almuerzo-de-moda-en-punta-del-este/"
-    },
-    {
-      "lugar": "Punta del Este",
-      "marcas": [],
-      "influencers": [
-        "Zaira Nara",
-        "Diego Boneta",
-        "Calu Rivero"
-      ],
-      "vinculo": "presencia",
-      "resumen": "Zaira Nara, Diego Boneta y Calu Rivero brillaron en el evento de Baron B en PDE. El espumante activó su presencia en el verano con figuras del circuito social argentino y mexicano.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Zaira Nara y figuras del cine en el evento exclusivo de Baron B",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/fotos/2026/12/31/zaira-nara-diego-boneta-y-calu-rivero-brillaron-en-el-exclusivo-evento-de-baron-b-en-punta-del-este/"
+      "resumen": "La Nación cubrió la noche de Año Nuevo en PDE: cachengue y electrónica en los principales venues del corredor, marcando el inicio de una temporada de alta intensidad festiva.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Maratón de fiestas abrió el 2027 en PDE",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/sociedad/del-cachengue-bajo-las-estrellas-a-la-electronica-como-fue-la-maraton-de-fiestas-que-abrio-2027-en-nid01012027"
     },
     {
       "lugar": "José Ignacio",
       "marcas": [],
-      "influencers": [
-        "Reina Máxima",
-        "rey Guillermo Alejandro"
-      ],
+      "influencers": [],
       "vinculo": "presencia",
-      "resumen": "La reina Máxima vacacionó en una chacra en José Ignacio con el rey y sus hijas, y almorzó en La Huella. PDE se consolida como destino aspiracional de referencia internacional.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "La reina Máxima vacacionó en chacra y almorzó en La Huella",
+      "resumen": "Celebridades y empresarios brindaron el 2027 en La Huella con sushi, música y vista al mar, consolidando el parador de José Ignacio como eje aspiracional de la temporada.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Noche exclusiva de Año Nuevo en La Huella",
       "medio": "Infobae",
-      "url": "https://www.infobae.com/teleshow/2026/12/31/el-plan-reservado-de-la-reina-maxima-en-punta-del-este-vacaciones-en-familia-almuerzo-vip-y-refugio-en-una-chacra/"
+      "url": "https://www.infobae.com/fotos/2027/01/01/celebridades-y-empresarios-disfrutaron-de-una-noche-exclusiva-frente-al-mar-en-jose-ignacio/"
     },
     {
       "lugar": "Punta del Este",
       "marcas": [],
       "influencers": [
-        "Wanda Nara"
+        "Reina Máxima Zorreguieta",
+        "Pampita",
+        "Zaira Nara"
       ],
       "vinculo": "presencia",
-      "resumen": "Wanda Nara mostró su enteriza de escote extremo en PDE, reafirmando el destino como escenario de lifestyle para las celebrities argentinas más seguidas del verano.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Wanda Nara luce su look de playa más audaz en PDE",
-      "medio": "TN",
-      "url": "https://tn.com.ar/estilo/celebridades/2026/12/31/en-punta-del-este-wanda-nara-mostro-su-enteriza-mas-jugada-escote-extremo-cavado-profundo-y-colaless/"
+      "resumen": "Infobae repasó los looks de verano de la reina Máxima, Pampita y Zaira Nara en PDE, consolidando al destino como referencia de imagen y aspiracionalidad de la temporada.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "De Máxima Zorreguieta a Pampita: looks en PDE",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/tendencias/2027/01/01/de-la-reina-maxima-zorreguieta-a-pampita-los-looks-que-inspiran-las-tendencias-de-moda-en-punta-del-este-2027/"
     },
     {
       "lugar": "Punta del Este",
+      "marcas": [],
+      "influencers": [
+        "Juliana Awada"
+      ],
+      "vinculo": "presencia",
+      "resumen": "La ex primera dama abrió el 2027 con una caminata frente al mar en PDE y salida con sus hijas, reafirmando al destino como espacio de imagen de la élite política y cultural.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Juliana Awada comenzó el 2027 en Punta del Este",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2027/01/01/juliana-awada-arranco-el-2027-en-punta-del-este-caminata-frente-al-mar-y-salida-con-sus-hijas/"
+    },
+    {
+      "lugar": "Punta del Este",
+      "marcas": [],
+      "influencers": [
+        "Wanda Nara",
+        "Zaira Nara"
+      ],
+      "vinculo": "presencia",
+      "resumen": "Wanda Nara recibió el 2027 en PDE con sus cinco hijos, sus padres y Zaira Nara en una cena íntima. El destino es el escenario de reunión familiar más seguido del verano argentino.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Wanda Nara y familia recibieron el 2027 en PDE",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2027/01/01/wanda-nara-recibio-el-2027-en-punta-del-este-nada-se-compara-con-la-felicidad-de-que-mis-cinco-hijos-esten-a-mi-lado/"
+    },
+    {
+      "lugar": "Punta del Este",
+      "marcas": [],
+      "influencers": [
+        "Pampita",
+        "Wanda Nara",
+        "Laurita Fernández"
+      ],
+      "vinculo": "presencia",
+      "resumen": "Infobae reunió la crónica del primer festejo del año: blanco, familia y PDE como eje central, con Pampita, Wanda Nara y Laurita Fernández entre los que eligieron el destino.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Así recibieron el 2027 los famosos argentinos",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2027/01/01/asi-recibieron-el-2027-los-famosos-vistieron-de-blanco-abrazaron-a-sus-seres-queridos-y-celebraron-el-comienzo-del-ano-desde-distintos-rincones-del-mundo/"
+    },
+    {
+      "lugar": "Punta del Este",
+      "marcas": [],
+      "influencers": [
+        "Pampita"
+      ],
+      "vinculo": "presencia",
+      "resumen": "Pampita despidió el 2026 en las playas de PDE con sus hijos Beltrán y Anita. El bienestar y la vida al aire libre en familia marcan el eje del estilo de temporada en el destino.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Pampita cerró el 2026 en la playa con sus hijos",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/teleshow/2027/01/01/pampita-despidio-el-2026-junto-a-sus-hijos-desde-las-playas-de-punta-del-este/"
+    },
+    {
+      "lugar": "Manantiales",
       "marcas": [],
       "influencers": [],
-      "vinculo": "mencion",
-      "resumen": "Más de 110.000 argentinos ingresaron a Uruguay entre el 20 y el 29 de diciembre, con vuelos a PDE en crecimiento. La demanda del destino se sostiene pese a los costos del viaje.",
-      "fecha": "2026-12-31",
-      "titulo_corto": "Más de 110.000 argentinos ya ingresaron a Uruguay",
+      "vinculo": "presencia",
+      "resumen": "Infobae documentó la apertura de temporada de Manantiales Golf. El club reunió a la élite social y deportiva, consolidando al golf como ocasión premium de la temporada en PDE.",
+      "fecha": "2027-01-01",
+      "titulo_corto": "Apertura de temporada de Manantiales Golf",
       "medio": "Infobae",
-      "url": "https://www.infobae.com/tendencias/2026/12/31/verano-en-uruguay-mas-de-110000-argentinos-ingresaron-al-pais-y-crecen-los-vuelos-a-punta-del-este/"
+      "url": "https://www.infobae.com/fotos/2027/01/01/31-fotos-la-apertura-de-verano-de-manantiales-golf-en-punta-del-este/"
     }
   ]
 }
