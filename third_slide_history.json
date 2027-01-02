@@ -9,7 +9,8 @@
         "temporada 2027",
         "aeropuerto y puerto a pleno",
         "apertura La Huella",
-        "110 mil argentinos en Uruguay"
+        "110 mil argentinos en Uruguay",
+        "Manantiales Golf apertura"
       ],
       "series": [
         {
@@ -38,6 +39,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -47,7 +57,9 @@
         "celebridades en José Ignacio",
         "famosos en la playa",
         "Navidad de famosos en PDE",
-        "Reina Máxima en PDE"
+        "Reina Máxima en PDE",
+        "celebrities en José Ignacio",
+        "Naomi Campbell en PDE"
       ],
       "series": [
         {
@@ -76,6 +88,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 4
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 5
         }
       ]
     },
@@ -84,7 +105,8 @@
       "aliases": [
         "cerveza USD 25",
         "carta de tragos viral",
-        "cuánto cuesta salir en PDE"
+        "cuánto cuesta salir en PDE",
+        "costo salir PDE"
       ],
       "series": [
         {
@@ -104,6 +126,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 0
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -113,7 +144,9 @@
         "Michael Bibi Año Nuevo",
         "fiesta electrónica José Ignacio",
         "Calu Rivero DJ Manantiales",
-        "agenda electrónica verano 2027"
+        "agenda electrónica verano 2027",
+        "cachengue y electrónica PDE",
+        "maratón de fiestas PDE"
       ],
       "series": [
         {
@@ -142,6 +175,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -150,7 +192,9 @@
       "aliases": [
         "Giani Odoguardi Stella Artois",
         "creadores con Stella en PDE",
-        "stellitos en PDE"
+        "stellitos en PDE",
+        "Stella Artois PDE verano",
+        "influencers jóvenes con Stella"
       ],
       "series": [
         {
@@ -170,6 +214,15 @@
           "x_engagement": 56,
           "x_views": 1203,
           "news_articles": 0
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": 1,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -177,7 +230,8 @@
       "label": "Corona Sunset en Punta del Este",
       "aliases": [
         "Corona Sunset verano",
-        "atardecer Corona PDE"
+        "atardecer Corona PDE",
+        "Corona Sunset Manantiales"
       ],
       "series": [
         {
@@ -194,6 +248,15 @@
           "from_date": "2026-12-29",
           "to_date": "2026-12-31",
           "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        },
+        {
+          "period_id": "3d-2027-01-01",
+          "from_date": "2026-12-30",
+          "to_date": "2027-01-01",
+          "x_volume": 1,
           "x_engagement": null,
           "x_views": null,
           "news_articles": 0

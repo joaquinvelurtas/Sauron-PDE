@@ -2,17 +2,27 @@
   "schema_version": 3,
   "methodology_version": "sauron_pde_v1",
   "period": {
-    "period_id": "3d-2026-12-31",
-    "from_date": "2026-12-29",
-    "to_date": "2026-12-31",
+    "period_id": "3d-2027-01-01",
+    "from_date": "2026-12-30",
+    "to_date": "2027-01-01",
     "days": 3
   },
   "trend_status": {
     "emerging": [
       {
         "topic_id": "famosos_vidriera_pde",
-        "title": "Los famosos convierten PDE en la gran vidriera del verano",
-        "summary": "Reina Máxima, Wanda Nara y Calu Rivero coparon paradores y escenarios de PDE: el destino funciona como set aspiracional que amplifica las ocasiones de consumo premium a través de medios y redes.",
+        "title": "Famosos argentinos en PDE como vidriera",
+        "summary": "Naomi Campbell, Reina Máxima, Wanda Nara y Pampita colmaron los portales. PDE opera como vidriera aspiracional de alto alcance: el destino es tendencia antes de que empiece la primera semana de temporada.",
+        "current_value": 14,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      },
+      {
+        "topic_id": "arranque_temporada_pde_2027",
+        "title": "PDE 2027 arranca lleno: 110k argentinos y agenda a pleno",
+        "summary": "Casi 110.000 argentinos ingresaron a Uruguay antes del 1.° de enero: apertura de La Huella, Manantiales Golf y una maratón de fiestas dan señales de una temporada que arrancó sin fase de calentamiento.",
         "current_value": 4,
         "historical_value": null,
         "source_support": [
@@ -21,22 +31,12 @@
       },
       {
         "topic_id": "electronica_fin_de_ano_pde",
-        "title": "La electrónica domina la agenda de fin de año en PDE",
-        "summary": "La agenda electrónica del verano 2027 llega hasta el 20 de febrero y Calu Rivero debutó como DJ en Manantiales. La música se consolida como eje de las fiestas en PDE, atrayendo al público joven premium.",
-        "current_value": 2,
+        "title": "Electrónica y cachengue: el verano festivo de PDE 2027",
+        "summary": "Calu Rivero DJeó en PDE la última noche del año; La Nación cubrió la maratón de fiestas. La electrónica se consolida como eje de la temporada, con Corona Sunset confirmado en Manantiales para el 4 de enero.",
+        "current_value": 3,
         "historical_value": null,
         "source_support": [
           "news"
-        ]
-      },
-      {
-        "topic_id": "stella_artois_influencers_pde",
-        "title": "Stella Artois activa la red 'stellitos' en PDE",
-        "summary": "Giani Odoguardi compartió su escapada a PDE con Stella Artois y 'los stellitos' en X (53 likes, 1.203 views): la marca se integra al circuito de creadores jóvenes que eligen PDE como destino de temporada.",
-        "current_value": 1,
-        "historical_value": null,
-        "source_support": [
-          "x"
         ]
       }
     ],
@@ -46,32 +46,43 @@
   "market_radar": {
     "brand": [
       {
-        "entity": "Stella Artois",
-        "headline": "Los 'stellitos' llevan Stella al verano joven de PDE",
-        "summary": "Giani Odoguardi protagonizó el único posteo verificado de Stella Artois en PDE. La marca se posiciona entre creadores jóvenes con potencial para activar el circuito social premium del verano.",
+        "entity": "Corona",
+        "headline": "Corona Sunset llega a Manantiales el 4 de enero",
+        "summary": "Somos_Uruguay anunció el evento Corona Sunset en Manantiales con enfoque sustentable. La activación posiciona a Corona en las fiestas electrónicas premium al aire libre, territorio central de la temporada.",
         "source_urls": [
-          "https://x.com/i/status/2138792850363953305"
+          "https://x.com/Somos_Uruguay/status/2138320136972956134"
+        ],
+        "asset_key": null
+      },
+      {
+        "entity": "Stella Artois",
+        "headline": "Stella Artois con influencers jóvenes en PDE",
+        "summary": "Una cuenta de fans documentó en X a influencers argentinos consumiendo Stella Artois en PDE al inicio de la temporada. La marca activa el territorio aspiracional con creadores jóvenes en el verano.",
+        "source_urls": [
+          "https://x.com/giamilaupdates/status/2138792850363953305"
         ],
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Fiestas electrónicas",
-        "headline": "La electrónica es el territorio central del verano 2027",
-        "summary": "La agenda electrónica llega hasta el 20 de febrero en PDE. Las fiestas en paradores y viñedos concentran las ocasiones premium del verano: tensión entre precio de acceso y deseo de participar.",
+        "entity": "Fiestas exclusivas en PDE",
+        "headline": "Fiestas exclusivas dan forma a la temporada premium",
+        "summary": "La agenda de La Huella, las fiestas de Año Nuevo y 110k argentinos en Uruguay dan forma a PDE como destino exclusivo. Los contextos premium son la principal ocasión de consumo de la temporada.",
         "source_urls": [
-          "https://www.infobae.com/inhouse/2026/12/31/musica-playas-y-grandes-fiestas-asi-sera-la-agenda-electronica-del-verano-2027/",
-          "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion/"
+          "https://www.infobae.com/fotos/2027/01/01/celebridades-y-empresarios-disfrutaron-de-una-noche-exclusiva-frente-al-mar-en-jose-ignacio/",
+          "https://www.lanacion.com.ar/sociedad/a-donde-van-turistas-de-todo-el-mundo-palpitan-las-exclusivas-fiestas-de-ano-nuevo-en-punta-del-este-nid31122026",
+          "https://www.lanacion.com.ar/sociedad/muy-buen-comienzo-de-verano-casi-110000-argentinos-ya-ingresaron-a-uruguay-y-lideraron-los-arribos-nid30122026"
         ],
         "asset_key": null
       },
       {
-        "entity": "Turismo argentino en PDE",
-        "headline": "Más de 110 mil argentinos ya ingresaron a Uruguay",
-        "summary": "Más de 110.000 argentinos ingresaron a Uruguay en el inicio del verano, con vuelos a PDE en crecimiento. El dato abre oportunidades para marcas que acompañen el ritual del viaje pese a la barrera del costo.",
+        "entity": "Lifestyle de verano en PDE",
+        "headline": "Playa, música y lifestyle como ocasión central",
+        "summary": "El verano en PDE combina bienestar en la playa, electrónica y la visibilidad social de famosos. Esta mezcla define la ocasión central de consumo de la temporada: outdoor, social y aspiracional.",
         "source_urls": [
-          "https://www.infobae.com/tendencias/2026/12/31/verano-en-uruguay-mas-de-110000-argentinos-ingresaron-al-pais-y-crecen-los-vuelos-a-punta-del-este/"
+          "https://www.lanacion.com.ar/sociedad/del-cachengue-bajo-las-estrellas-a-la-electronica-como-fue-la-maraton-de-fiestas-que-abrio-2027-en-nid01012027",
+          "https://www.infobae.com/tendencias/2026/12/30/la-mansa-la-brava-montoya-y-garzon-cuales-son-las-playas-mas-codiciadas-del-verano-en-punta-del-este"
         ],
         "asset_key": null
       }
@@ -79,24 +90,24 @@
     "influencers": [
       {
         "entity": "Calu Rivero",
-        "headline": "Calu Rivero se instala como DJ en el circuito nocturno de PDE",
-        "summary": "Apareció en dos contextos clave: como DJ en Manantiales junto a La Bomba de Tiempo y en el evento de Baron B. Figura más transversal del período entre música electrónica, marca y circuito aspiracional.",
+        "headline": "Calu Rivero DJeó en PDE para despedir el 2026",
+        "summary": "Calu Rivero actuó como DJ en PDE la noche del 31 de diciembre, fusionando electrónica y percusión. Una figura con imagen wellness activa el territorio musical de la temporada desde el primer evento.",
         "source_urls": [
-          "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion/",
-          "https://www.infobae.com/fotos/2026/12/31/zaira-nara-diego-boneta-y-calu-rivero-brillaron-en-el-exclusivo-evento-de-baron-b-en-punta-del-este/"
+          "https://www.infobae.com/teleshow/2026/12/31/calu-rivero-despidio-el-ano-en-punta-del-este-como-dj-noche-de-musica-electronica-y-percusion"
         ],
         "asset_key": null
       },
       {
-        "entity": "Giani Odoguardi",
-        "headline": "Giani Odoguardi activa Stella Artois en el free shop del verano",
-        "summary": "@giamilaupdates compartió a Giani Odoguardi en PDE con Stella Artois: el creador combina presencia en el destino con activación de marca, señal de integración orgánica entre lifestyle y cerveza premium.",
+        "entity": "Reina Máxima Zorreguieta",
+        "headline": "Reina Máxima, figura aspiracional de la temporada",
+        "summary": "La reina Máxima pasó días en José Ignacio y generó múltiples notas en medios argentinos. Su presencia suma imagen internacional al destino y amplifica el alcance aspiracional de la temporada.",
         "source_urls": [
-          "https://x.com/i/status/2138792850363953305"
+          "https://www.infobae.com/tendencias/2026/12/31/la-reina-maxima-de-paseo-por-jose-ignacio-su-look-informal-en-verde-oliva",
+          "https://www.lanacion.com.ar/espectaculos/personajes/en-fotos-la-reina-maxima-despide-el-ano-en-punta-del-este-con-look-de-verano-y-un-almuerzo-familiar-nid31122026"
         ],
         "asset_key": null
       }
     ],
-    "takeaway": "PDE arrancó con celebrities, electrónica y turismo argentino a pleno: Stella Artois ya está en el circuito joven a través de Giani Odoguardi y 'los stellitos'."
+    "takeaway": "PDE arrancó la temporada con celebrities, 110k argentinos y marcas activando en el territorio de fiestas premium: la primera semana ya define el tono del verano."
   }
 }
